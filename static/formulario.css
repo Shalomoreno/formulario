@@ -1,0 +1,55 @@
+.a{
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+    color: #000000;
+    font-family: Arial;
+    font-style: normal;
+}
+
+form{
+    background-color: #dfdfdf;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.campo{
+    margin-bottom: 15px;
+    text-align: left;
+    font-family: Arial;
+    font-style: normal;
+}
+
+.campo label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input, .campo textarea{
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #5e8fce;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.boton {
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

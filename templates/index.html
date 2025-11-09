@@ -5,20 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulario de registro</title>
+    <link rel="stylesheet" href="/static/formulario.css">
 </head>
 
 <body>
     <div class="formulario">
         <h1 class="a">Formulario de registro</h1>
 
-        <form method="POST" action="/">
+        <form method="POST" action="/formulario">
             <div class="campo">
                 <label for="nombre">Nombre: </label>
                 <input autocomplete="off" name="nombre" id="nombre" required>
             </div>
             <div class="campo">
                 <label for="apellido">Apellido: </label>
-                <input autocomplete="off" name="nombre" id="nombre" required>
+                <input autocomplete="off" name="apellido" id="apellido" required>
             </div>
             <div class="campo">
                 <label for="direccion">Dirección: </label>
@@ -27,7 +28,7 @@
 
             <div class="campo">
                 <label for="telefono">Teléfono: </label>
-                <input auto|complete="off" type="tel" name="telefono" id="telefono" required>
+                <input autocomplete="off" type="tel" name="telefono" id="telefono" required>
             </div>
 
             <div class="campo">
@@ -41,7 +42,6 @@
             </div>
 
             <div class="boton">
-
                 <button type="submit">Enviar</button>
 
             </div>
